@@ -6,6 +6,10 @@
 * [使用Docker快速安装部署](https://github.com/bcosorg/bcos/blob/master/docker/README.md)
 * [使用说明书](https://github.com/bcosorg/bcos/blob/master/doc/manual/manual.md)
 
+## 应用案例
+
+* [微粒贷备付金及对账平台](https://github.com/bcosorg/bcos/blob/master/docker/README.md)
+
 ## 常见问题
 
 * [常见问题解答][FAQ]
